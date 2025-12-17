@@ -1,0 +1,9 @@
+# Core dependencies
+pandas>=2.0
+numpy>=1.24
+
+# Data sources
+yfinance>=0.2.0
+
+# Reporting / plots
+matplotlib>=3.7

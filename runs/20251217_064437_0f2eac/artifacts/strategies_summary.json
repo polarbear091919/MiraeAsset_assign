@@ -1,0 +1,39 @@
+{
+  "momentum_walkforward_v1": {
+    "status": "ok",
+    "strategy_id": "momentum_walkforward_v1",
+    "config": {
+      "universe": [
+        "XLB",
+        "XLE",
+        "XLF",
+        "XLI",
+        "XLK",
+        "XLP",
+        "XLU",
+        "XLV",
+        "XLY"
+      ],
+      "momentum_cols": [
+        "mom_126_21",
+        "mom_252_21"
+      ],
+      "topk_grid": [
+        5
+      ],
+      "tau_grid": [
+        2.0
+      ],
+      "rebalance": "M",
+      "train_years": 3,
+      "default_mom_col": "mom_252_21",
+      "default_topk": 5,
+      "default_tau": 2.0,
+      "forward_fill_scores": false
+    },
+    "rows": 56412,
+    "min_date": "2000-01-03",
+    "max_date": "2024-11-29",
+    "n_trade_dates": 6268
+  }
+}

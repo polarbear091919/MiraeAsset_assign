@@ -1,0 +1,19 @@
+{
+  "run_id": "20251217_064718_2543d6",
+  "utc_time": "2025-12-17T06:47:18.065825+00:00",
+  "args": {
+    "start": "2000-01-01",
+    "end": "2024-12-01",
+    "update": false,
+    "tickers": "SPY,XLB,XLE,XLF,XLI,XLK,XLP,XLU,XLV,XLY",
+    "macro_series": "GS10,GS1M,VIXCLS",
+    "momentum_universe": "XLB,XLE,XLF,XLI,XLK,XLP,XLU,XLV,XLY",
+    "rebalance": "M",
+    "train_years": 3,
+    "cost_bps": 5.0,
+    "slippage_bps": 5.0,
+    "initial_capital": 1000000.0,
+    "db_path": "C:\\Users\\imyon\\PycharmProjects\\MiraeAsset\\data\\mini_factory.sqlite",
+    "log_level": "INFO"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "start": "2000-01-01",
+  "end": "2024-12-01",
+  "update": false,
+  "prices": {
+    "by_ticker": {},
+    "total_rows": 0,
+    "source": "yahoo"
+  },
+  "macro": {
+    "by_series": {},
+    "total_rows": 0,
+    "source": "fred"
+  },
+  "skipped": true
+}

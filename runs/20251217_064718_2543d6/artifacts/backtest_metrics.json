@@ -1,0 +1,22 @@
+{
+  "momentum_walkforward_v1": {
+    "cumulative_return_net": 8.408093460194612,
+    "cagr_net": 0.09432195079596783,
+    "sharpe_net": 0.5911290512758601,
+    "mdd_net": -0.4453937641003678,
+    "avg_daily_turnover": 0.008917757874204483,
+    "annualized_turnover": 2.24727498429953,
+    "total_turnover": 55.88758859763949,
+    "total_cost": 0.0558875885976395,
+    "avg_daily_cost": 8.917757874204484e-06,
+    "cost_bps": 5.0,
+    "slippage_bps": 5.0,
+    "status": "ok",
+    "strategy_id": "momentum_walkforward_v1",
+    "n_days": 6267,
+    "excess_cagr": 0.007186453974884044,
+    "information_ratio": 0.1445575943811975,
+    "beta": 0.8325733610465013,
+    "alpha": 0.02810784658324338
+  }
+}

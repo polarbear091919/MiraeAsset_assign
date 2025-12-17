@@ -1,0 +1,23 @@
+2025-12-17 15:44:37 | INFO | mini_factory | Run started: 20251217_064437_0f2eac
+2025-12-17 15:44:37 | INFO | mini_factory | Params saved: C:\Users\imyon\PycharmProjects\MiraeAsset\runs\20251217_064437_0f2eac\params.json
+2025-12-17 15:44:37 | INFO | mini_factory | DB: C:\Users\imyon\PycharmProjects\MiraeAsset\data\mini_factory.sqlite
+2025-12-17 15:44:37 | INFO | mini_factory | Tickers (union): ['SPY', 'XLB', 'XLE', 'XLF', 'XLI', 'XLK', 'XLP', 'XLU', 'XLV', 'XLY']
+2025-12-17 15:44:37 | INFO | mini_factory | Macro series: ['GS10', 'GS1M', 'VIXCLS']
+2025-12-17 15:44:37 | INFO | mini_factory | --update not set: skipping network ingestion (using existing DB only).
+2025-12-17 15:44:37 | INFO | mini_factory | Ingestion summary saved: C:\Users\imyon\PycharmProjects\MiraeAsset\runs\20251217_064437_0f2eac\artifacts\ingest_summary.json
+2025-12-17 15:44:40 | INFO | mini_factory | [quality] prices rows=62680, macro rows=7082
+2025-12-17 15:44:40 | INFO | mini_factory | [quality] status_counts={'PASS': 8, 'WARN': 3, 'FAIL': 0, 'SKIP': 0}
+2025-12-17 15:44:40 | INFO | mini_factory | Quality report saved: C:\Users\imyon\PycharmProjects\MiraeAsset\runs\20251217_064437_0f2eac\artifacts\quality_report.json
+2025-12-17 15:44:40 | INFO | mini_factory | Quality report (md) saved: C:\Users\imyon\PycharmProjects\MiraeAsset\runs\20251217_064437_0f2eac\artifacts\quality_report.md
+2025-12-17 15:44:40 | INFO | mini_factory | [features] building features_daily (version=v1) for 10 tickers (2000-01-01..2024-12-01)
+2025-12-17 15:44:43 | INFO | mini_factory | [features] upserted 62680 rows into features_daily.
+2025-12-17 15:44:43 | INFO | mini_factory | Features summary saved: C:\Users\imyon\PycharmProjects\MiraeAsset\runs\20251217_064437_0f2eac\artifacts\features_summary.json
+2025-12-17 15:44:49 | INFO | mini_factory | Momentum weights saved: C:\Users\imyon\PycharmProjects\MiraeAsset\runs\20251217_064437_0f2eac\artifacts\weights_momentum_walkforward.csv
+2025-12-17 15:44:49 | INFO | mini_factory | Walk-forward selection saved: C:\Users\imyon\PycharmProjects\MiraeAsset\runs\20251217_064437_0f2eac\artifacts\walkforward_momentum_selection.json
+2025-12-17 15:44:49 | INFO | mini_factory | Strategies summary saved: C:\Users\imyon\PycharmProjects\MiraeAsset\runs\20251217_064437_0f2eac\artifacts\strategies_summary.json
+2025-12-17 15:44:49 | INFO | mini_factory | Benchmark (SPY) computed: CAGR=7.98%, Sharpe=0.484
+2025-12-17 15:44:51 | INFO | mini_factory | Backtest metrics saved: C:\Users\imyon\PycharmProjects\MiraeAsset\runs\20251217_064437_0f2eac\artifacts\backtest_metrics.json
+2025-12-17 15:44:51 | INFO | mini_factory | Backtest daily saved: C:\Users\imyon\PycharmProjects\MiraeAsset\runs\20251217_064437_0f2eac\artifacts\backtest_momentum_walkforward_v1_daily.csv
+2025-12-17 15:44:51 | INFO | mini_factory | Backtest trades saved: C:\Users\imyon\PycharmProjects\MiraeAsset\runs\20251217_064437_0f2eac\artifacts\backtest_momentum_walkforward_v1_trades.csv
+2025-12-17 15:44:55 | INFO | mini_factory | Report saved: C:\Users\imyon\PycharmProjects\MiraeAsset\runs\20251217_064437_0f2eac\artifacts\report.md
+2025-12-17 15:44:55 | INFO | mini_factory | Run finished successfully: 20251217_064437_0f2eac

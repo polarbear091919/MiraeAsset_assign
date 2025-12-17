@@ -1,0 +1,24 @@
+{
+  "status": "ok",
+  "rows": 62680,
+  "min_date": "2000-01-03",
+  "max_date": "2024-11-29",
+  "feature_version": "v1",
+  "tickers": [
+    "SPY",
+    "XLB",
+    "XLE",
+    "XLF",
+    "XLI",
+    "XLK",
+    "XLP",
+    "XLU",
+    "XLV",
+    "XLY"
+  ],
+  "macro_series": [
+    "GS10",
+    "GS1M",
+    "VIXCLS"
+  ]
+}
